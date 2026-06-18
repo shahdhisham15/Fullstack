@@ -1,101 +1,11 @@
-* {
-  padding: 0px;
-  margin: 0px;
+.carousel-caption{
+    position: absolute;
+    top: 40%;
 }
 
-/* start nav-home */
-
-.nav-home {
-height: 700px;
-background-image: url(../img/download.jpg);
-background-size: cover;
+.taps li{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: #fff;
 }
-
-.nav-home img {
-  width: 100px;
-  margin-right: 200px;
-}
-
-.nav li a{
-  font-size: 20px;
-  font-weight: bold;
-}
-
-.nav-home ul button{
-  margin-left: 200px;
-}
-
-.nav-home-caption{
-  margin-top: 150px;
-  color: #fff;
-  background-color: hsl(157.38deg 26.41% 54.71%);
-  width: fit-content;
-  padding: 70px;
-  line-height: 50px;
-  letter-spacing: 2px;
-  border-radius: 25px;
-  margin-left: 200px;
-  padding-bottom: 100px;
-}
-/* end nav-home */
-
-/* start school-home */
-
-.school-home hr {
-  width: 200px;
-  height: 3px;
-  background-color: brown;
-  margin: auto;
-  margin-bottom: 40px;
-}
-
-/*end school-home */
-
-/* start toutch-home */
-
-.tuotch-home {
-  padding: 100px;
-  background:
-    url(../img/Path\ 62.png), url(../img/i-love-my-job-so-much_329181-2178.png);
-  background-position: center;
-  background-size: cover;
-  height: 750px;
-}
-
-@media (max-width: 991px) {
-  .tuotch-home {
-    height: fit-content;
-  }
-}
-
-/* end toutch-home */
-
-/* dtart info-home */
-
-.info-home{
-  margin-top: 80px;
-  margin-bottom: 80px;
-}
-
-/* end info-home */
-
-/* start footer-home */
-
-.footer-home {
-  padding-top: 30px;
-  background-color: hsl(167.78deg 78.26% 27.06%);
-  height: fit-content;
-  border-radius: 130px 130px 0px 0px;
-  color: white;
-}
-.footer-home a {
-  display: block;
-  text-decoration: none;
-  color: white;
-  margin-bottom: 20px;
-}
-.footer-home h3 {
-  color: #c0897a;
-}
-
-/* end footer-home */
