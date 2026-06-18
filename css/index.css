@@ -1,11 +1,11 @@
-.carousel-caption{
-    position: absolute;
-    top: 40%;
-}
+/* Default height for small devices */
+    #intro-example {
+      height: 400px;
+    }
 
-.taps li{
-    width: 15px;
-    height: 15px;
-    border-radius: 50%;
-    background-color: #fff;
-}
+    /* Height for devices larger than 992px */
+    @media (min-width: 992px) {
+      #intro-example {
+        height: 600px;
+      }
+    }
