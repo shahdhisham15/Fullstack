@@ -1,0 +1,17 @@
+/* start header home section */
+
+.header-home {
+    background-image: url(../img/download.jpg);
+    background-size: cover;
+}
+
+/* end header home section */
+
+/* start touch home section */
+
+.touch-home {
+    background-image: url(../img/Path62.png), url(../img/i-love-my-job-so-much_329181-2178.png) ;
+    background-size: cover;
+}
+
+/* end touch home section */
