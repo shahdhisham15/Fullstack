@@ -1,27 +1,10 @@
-document.querySelector("#form-valid").addEventListener("submit", function (event){
-
-    var works=document.querySelector("#works").value;
-    var result=document.querySelector("#result");
-
-
-    
-    if(works==""){
-        alert("Enter Value");
-        event.preventDefault();
+window.addEventListener("scroll",function(){
+    var scrollValue = window.scrollY;
+    var navbar = this.document.querySelector(".navbar");
+    if(scrollValue>300){
+        navbar.setAttribute("class","navbar navbar-expand-lg navbar-dark bg-primary");
     }
-
     else{
-    var myLi=document.createElement("li");
-    myLi.innerHTML=`<span>${works}</span>
-                    <i class="fa-solid fa-trash" style="color: rgb(2, 0, 7);"></i>
-                     `;
-    
-    result.append(myLi);
-    document.querySelector("#works").value='';
-    document.querySelector(".fa-trash").onclick=function(){
-        myLi.remove();
+         navbar.setAttribute("class","navbar navbar-expand-lg navbar-dark bg-danger");
     }
-    event.preventDefault();
-    }
-
 })
