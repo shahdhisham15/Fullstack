@@ -1,28 +1,27 @@
-// one by one way:
-document.querySelector("#red").onclick = function(){
-    document.querySelector("#demo").style.color = "red";
-}
-document.querySelector("#yellow").onclick = function(){
-    document.querySelector("#demo").style.color = "yellow";
-}
-document.querySelector("#green").onclick = function(){
-    document.querySelector("#demo").style.color = "green";
-}
+document.querySelector("#form-valid").addEventListener("submit", function (event){
+
+    var works=document.querySelector("#works").value;
+    var result=document.querySelector("#result");
 
 
-// Easiest way:
-document.querySelectorAll(".btn").forEach(function(item){
-    item.onclick = function(event){
-        document.querySelector("#demoo").style.color = event.target.id;
-    }   
-})
+    
+    if(works==""){
+        alert("Enter Value");
+        event.preventDefault();
+    }
 
+    else{
+    var myLi=document.createElement("li");
+    myLi.innerHTML=`<span>${works}</span>
+                    <i class="fa-solid fa-trash" style="color: rgb(2, 0, 7);"></i>
+                     `;
+    
+    result.append(myLi);
+    document.querySelector("#works").value='';
+    document.querySelector(".fa-trash").onclick=function(){
+        myLi.remove();
+    }
+    event.preventDefault();
+    }
 
-
-// Formal way:
-document.querySelectorAll(".pen").forEach(function(items){
-    items.onclick = function(){
-        document.querySelector("#demooo").style.color = items.dataset.color;
-        document.querySelector("#demooo").style.textAlign = items.dataset.align;
-    }   
 })
